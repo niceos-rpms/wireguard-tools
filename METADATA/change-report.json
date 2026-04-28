@@ -1,0 +1,72 @@
+{
+  "actions": [
+    "spec_created",
+    "source_added:wireguard-tools-1.0.20260223.tar.xz",
+    "sources_sha256_written",
+    "sources_extra_sha256_written",
+    "sources_gost_written",
+    "sources_extra_gost_written",
+    "lock_written",
+    "metadata_written"
+  ],
+  "diff": {
+    "package": "wireguard-tools",
+    "package_fields": {
+      "epoch": {
+        "changed": false,
+        "new": null,
+        "old": null
+      },
+      "evr": {
+        "changed": true,
+        "new": "1.0.20260223-1",
+        "old": null
+      },
+      "name": {
+        "changed": false,
+        "new": "wireguard-tools",
+        "old": null
+      },
+      "release": {
+        "changed": true,
+        "new": "1",
+        "old": null
+      },
+      "version": {
+        "changed": true,
+        "new": "1.0.20260223",
+        "old": null
+      }
+    },
+    "sources": {
+      "added": [
+        "wireguard-tools-1.0.20260223.tar.xz"
+      ],
+      "changed_same_name": [],
+      "kind_or_index_changed": [],
+      "new_total": 1,
+      "old_total": 0,
+      "removed": [],
+      "unchanged": []
+    },
+    "spec": {
+      "changed_vs_dst": false,
+      "changed_vs_lock": false,
+      "dst_sha256": null,
+      "exists_in_core": false,
+      "new_sha256": "df710f918261b5dbb8131bccc2d4765c4eb3424aa419aa54813fa50ac2998752",
+      "old_lock_sha256": null
+    },
+    "spec_file": "wireguard-tools.spec",
+    "status": "new"
+  },
+  "dry_run": false,
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "mode": "update",
+  "package": "wireguard-tools",
+  "run_id": "20260428T134426Z"
+}

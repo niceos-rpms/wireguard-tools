@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "wireguard-tools-1.0.20260223.tar.xz",
+      "gost12": "569f78f48217575ef5c0aec41a569d5878446b90860e9e4bfb78487cd607ed9d",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "wireguard-tools-1.0.20260223.tar.xz",
+      "remote_url": "https://git.zx2c4.com/wireguard-tools/snapshot/wireguard-tools-1.0.20260223.tar.xz",
+      "sha256": "af459827b80bfd31b83b08077f4b5843acb7d18ad9a33a2ef532d3090f291fbf",
+      "size": 100472,
+      "token": "https://git.zx2c4.com/wireguard-tools/snapshot/wireguard-tools-1.0.20260223.tar.xz",
+      "wanted": "wireguard-tools-1.0.20260223.tar.xz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "wireguard-tools",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "1.0.20260223-1",
+    "name": "wireguard-tools",
+    "release": "1",
+    "version": "1.0.20260223"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "wireguard-tools.spec",
+    "gost12": "17dd6b78ad5e75c3f0f0e7ae22d23214a356a13502a6ddf91b311d3e5fcd31cf",
+    "preprocessed_sha256": "3ffb4cdae3b68f00db477b8a44a10dcbb19b2d335fe62ce8e13b9658e09e0e35",
+    "sha256": "df710f918261b5dbb8131bccc2d4765c4eb3424aa419aa54813fa50ac2998752"
+  }
+}

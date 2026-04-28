@@ -1,0 +1,100 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:wireguard-tools:wireguard-tools:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "gcc",
+      "make",
+      "systemd-devel"
+    ],
+    "Requires": [
+      "systemd"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/wireguard-tools@1.0.20260223-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": true,
+    "sources_added": 1,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "17accf0c1ebb447dfec9e1984ffbb5876fd715bfaf491cdbfa4a8c2d00a067b9",
+  "metadata_format": 2,
+  "package_dir": "wireguard-tools",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/wireguard-tools.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "wireguard-tools-1.0.20260223.tar.xz",
+        "gost12": "569f78f48217575ef5c0aec41a569d5878446b90860e9e4bfb78487cd607ed9d",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "wireguard-tools-1.0.20260223.tar.xz",
+        "remote_url": "https://git.zx2c4.com/wireguard-tools/snapshot/wireguard-tools-1.0.20260223.tar.xz",
+        "sha256": "af459827b80bfd31b83b08077f4b5843acb7d18ad9a33a2ef532d3090f291fbf",
+        "size": 100472,
+        "token": "https://git.zx2c4.com/wireguard-tools/snapshot/wireguard-tools-1.0.20260223.tar.xz",
+        "wanted": "wireguard-tools-1.0.20260223.tar.xz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "1.0.20260223-1",
+    "gost12": "17dd6b78ad5e75c3f0f0e7ae22d23214a356a13502a6ddf91b311d3e5fcd31cf",
+    "license": "GPLv2",
+    "name_tag": "wireguard-tools",
+    "preprocessed_sha256": "3ffb4cdae3b68f00db477b8a44a10dcbb19b2d335fe62ce8e13b9658e09e0e35",
+    "release": "1",
+    "sha256": "df710f918261b5dbb8131bccc2d4765c4eb3424aa419aa54813fa50ac2998752",
+    "summary": "Инструменты для работы с VPN WireGuard / Tools for working with WireGuard VPN",
+    "url": "https://www.wireguard.com/",
+    "version": "1.0.20260223"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "git.zx2c4.com",
+      "www.wireguard.com"
+    ]
+  }
+}

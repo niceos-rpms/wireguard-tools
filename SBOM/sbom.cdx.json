@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://www.wireguard.com/"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPLv2"
+          }
+        }
+      ],
+      "name": "wireguard-tools",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "wireguard-tools"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.0.20260223-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "df710f918261b5dbb8131bccc2d4765c4eb3424aa419aa54813fa50ac2998752"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "17accf0c1ebb447dfec9e1984ffbb5876fd715bfaf491cdbfa4a8c2d00a067b9"
+        }
+      ],
+      "purl": "pkg:rpm/wireguard-tools@1.0.20260223-1",
+      "type": "library",
+      "version": "1.0.20260223-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "af459827b80bfd31b83b08077f4b5843acb7d18ad9a33a2ef532d3090f291fbf"
+        }
+      ],
+      "name": "wireguard-tools-1.0.20260223.tar.xz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://git.zx2c4.com/wireguard-tools/snapshot/wireguard-tools-1.0.20260223.tar.xz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "wireguard-tools-1.0.20260223.tar.xz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://www.wireguard.com/"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPLv2"
+          }
+        }
+      ],
+      "name": "wireguard-tools",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "wireguard-tools"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.0.20260223-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "df710f918261b5dbb8131bccc2d4765c4eb3424aa419aa54813fa50ac2998752"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "17accf0c1ebb447dfec9e1984ffbb5876fd715bfaf491cdbfa4a8c2d00a067b9"
+        }
+      ],
+      "purl": "pkg:rpm/wireguard-tools@1.0.20260223-1",
+      "type": "library",
+      "version": "1.0.20260223-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}
